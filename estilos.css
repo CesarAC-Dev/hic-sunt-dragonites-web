@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar{
+    background-color: #2c3e50;
+    position: sticky;
+    top: 0;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+.navbar-logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-item a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-item a:hover {
+    color: #3498db;
+}
+
+/* Dropdown styles for Aventura */
+.nav-item.dropdown {
+    position: relative;
+}
+.dropdown-toggle {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+.dropdown-toggle:hover {
+    color: #3498db;
+}
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #34495e;
+    min-width: 180px;
+    list-style: none;
+    padding: 8px 0;
+    border-radius: 4px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    z-index: 1000;
+}
+.dropdown-menu li a {
+    display: block;
+    padding: 8px 16px;
+    color: #fff;
+    text-decoration: none;
+    white-space: nowrap;
+}
+.dropdown-menu li a:hover {
+    background: #2c3e50;
+    color: #3498db;
+}
+.nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+}
