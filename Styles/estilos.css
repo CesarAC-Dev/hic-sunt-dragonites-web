@@ -8,6 +8,7 @@ body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+/*Toda la barra de navegacion*/
 .navbar{
     background-color: #2c3e50;
     position: sticky;
@@ -20,42 +21,46 @@ body {
     height: 70px;
 }
 
+/*Logo de la barra de navegacion*/
 .navbar-logo {
     color: #fff;
     font-size: 24px;
     font-weight: bold;
     text-decoration: none;
+    cursor: pointer;
 }
 
+/*Contenedor de los menus principales del navbar*/
 .nav-menu {
     display: flex;
     list-style: none;
     gap: 30px;
 }
 
-.nav-item a {
-    color: #fff;
-    text-decoration: none;
-    font-weight: 500;
-    transition: color 0.3s ease;
-}
-
-.nav-item a:hover {
-    color: #3498db;
-}
-
-/* Dropdown styles for Aventura */
-.nav-item.dropdown {
+/* Asegurar que el dropdown se posicione relativo al <li> padre*/
+.nav-menu li {
     position: relative;
 }
-.dropdown-toggle {
+
+/* Mostrar dropdown al hacer hover en el <li> padre */
+.nav-menu li:hover .dropdown-menu {
+    display: block;
+}
+
+/*Cada uno de los menus principales del navbar*/
+.dropdown-element{
     color: #fff;
     text-decoration: none;
     font-weight: 500;
+    cursor: pointer;
 }
-.dropdown-toggle:hover {
+
+/*Cada uno de los menus principales del navbar cuando se hace hover*/
+.dropdown-element:hover {
     color: #3498db;
 }
+
+/*Caja del dropdown que sale */
 .dropdown-menu {
     display: none;
     position: absolute;
@@ -69,17 +74,19 @@ body {
     box-shadow: 0 6px 12px rgba(0,0,0,0.15);
     z-index: 1000;
 }
+
+/*los elementos del dropdown*/
 .dropdown-menu li a {
     display: block;
     padding: 8px 16px;
     color: #fff;
     text-decoration: none;
     white-space: nowrap;
+    cursor: pointer;
 }
+
+/*los elementos del dropdown cuando se hace hover*/
 .dropdown-menu li a:hover {
     background: #2c3e50;
     color: #3498db;
-}
-.nav-item.dropdown:hover .dropdown-menu {
-    display: block;
 }
